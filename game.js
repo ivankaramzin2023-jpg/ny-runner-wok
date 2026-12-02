@@ -597,7 +597,7 @@ class Game {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
-                    'bot-key': '5a690b97-a52d-4e74-837e-c393a7e7b629'
+                    'bot-key': '9MJzhiPOFihSJUcaTLynQ8GTC5vgfwzJ3y8v1zh721vzQ64qv17ikGR4T6e5yopTUjLdQMHxG1ktEEKYdrRlHQ'
                 },
                 body: JSON.stringify(payload)
             });
