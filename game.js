@@ -49,11 +49,11 @@ updateAppDimensions();
 const GAME_CONFIG = {
     width: 390,
     height: 844,
-    gravity: 0.27,
-    thrust: -0.45,          // Smooth lift while holding
-    tapImpulse: -4.4,       // Controlled jump impulse per tap
-    maxSpeedY: 6.5,
-    baseScrollSpeed: 4.85,  // Exact initial speed matching LB_Game_18_12_2 (speedScroll=9 @ 60fps = 0.75 screen/s)
+    gravity: 0.22,
+    thrust: -0.37,          // Gentle smooth lift while holding
+    tapImpulse: -3.9,       // Gentle jump impulse per tap
+    maxSpeedY: 5.5,
+    baseScrollSpeed: 3.64,  // -25% slower scroll speed for easier gameplay
     targetScore: 300
 };
 
@@ -1903,7 +1903,7 @@ class Game {
 
         const progressRatio = Math.min(1.0, this.score / this.targetScore);
 
-        const currentSpeed = GAME_CONFIG.baseScrollSpeed + progressRatio * 1.8;
+        const currentSpeed = GAME_CONFIG.baseScrollSpeed + progressRatio * 1.35;
 
 
 
@@ -2041,7 +2041,7 @@ class Game {
 
         this.spawnTimer += dt;
 
-        const spawnInterval = Math.max(1.2, 2.0 - progressRatio * 0.75);
+        const spawnInterval = Math.max(1.6, 2.65 - progressRatio * 1.0);
 
         if (this.spawnTimer >= spawnInterval) {
 
